@@ -12,11 +12,14 @@
 - Contact — 이메일, WhatsApp(+82 10-3600-6941), 사업장 주소, 사업자등록번호
 - Footer — 상호 ELEGANT · 대표 Kim Sungjin · 사업자등록번호 652-04-02428 · 주소
 
-## GitHub Pages 배포 방법
-1. GitHub에서 새 저장소를 만듭니다(예: `elegant-website`). Public으로 설정합니다.
-2. 이 폴더의 `index.html`을 저장소 최상위에 올립니다(웹 화면의 **Add file → Upload files**로 끌어다 놓아도 됩니다).
-3. 저장소 **Settings → Pages**에서 Source를 `Deploy from a branch`, Branch를 `main` / `root`로 저장합니다.
-4. 1~2분 뒤 `https://<계정명>.github.io/elegant-website/`로 열립니다.
+## 배포 상태 (2026-12-03)
+- 저장소: https://github.com/angkum/elegant-website (Public)
+- 라이브 사이트: https://angkum.github.io/elegant-website/
+- GitHub Pages: `main` 브랜치 / `(root)` 배포, 2026-12-03 활성화 완료
+
+## 수정 후 배포 방법
+`main` 브랜치에 `index.html`을 커밋·푸시하면 GitHub Pages가 자동으로 다시 빌드합니다(1~2분).
+저장소 Settings → Pages의 Source가 `Deploy from a branch` · `main` · `/(root)`로 되어 있어야 합니다.
 
 커스텀 도메인을 붙이려면 저장소 Settings → Pages → Custom domain에 도메인을 입력하고 DNS를 연결하면 됩니다.
 
