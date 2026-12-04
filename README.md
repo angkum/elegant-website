@@ -4,10 +4,11 @@
 파일 하나(`index.html`)로 완결되어 있어 외부 이미지·폰트·스크립트 없이 그대로 배포할 수 있습니다.
 
 ## 구성
-- Header / Nav — About · Products · Process · Contact, Request Quote 버튼(모바일 햄버거 메뉴 포함)
+- Header / Nav — About · Products · Track Record · Process · Contact, Request Quote 버튼(모바일 햄버거 메뉴 포함)
 - Hero — 헤드라인, 소개, Contact·WhatsApp 버튼, 사업자 정보 확인 카드
 - About ELEGANT — 직접 소싱·투명 견적·수출 서류(PI, Packing List, Commercial Invoice, CO)·물류
 - Core Product Categories — K-Beauty & Skincare / Automotive Parts / Industrial & Electrical Supplies
+- Public Procurement Track Record — 한국 공공조달 납품 4건(육군 25사단·구리시청·인천국제공항공사·화성시청), 발주기관·사업명·시기·완료 상태 표기(계약금액은 영업비밀 보호상 미표기)
 - How We Work — 문의 → 직접 소싱·PI → 검수·수출서류 → FOB·CIF·EXW 선적
 - Contact — 이메일, WhatsApp(+82 10-3600-6941), 사업장 주소, 사업자등록번호
 - Footer — 상호 ELEGANT · 대표 Kim Sungjin · 사업자등록번호 652-04-02428 · 주소
