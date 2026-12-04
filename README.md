@@ -17,6 +17,7 @@
 - 저장소: https://github.com/angkum/elegant-website (Public)
 - 라이브 사이트: https://angkum.github.io/elegant-website/
 - GitHub Pages: `main` 브랜치 / `(root)` 배포, 2026-12-03 활성화 완료
+- 2026-12-04: `Public Procurement Track Record` 섹션(공공조달 납품 4건) 추가 배포
 
 ## 수정 후 배포 방법
 `main` 브랜치에 `index.html`을 커밋·푸시하면 GitHub Pages가 자동으로 다시 빌드합니다(1~2분).
